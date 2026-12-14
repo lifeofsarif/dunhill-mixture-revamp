@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dunhill Kretek — Hitam Juga Bisa Smooth</title>
+  <meta name="description" content="Dunhill Hand Crafted Kretek. A modern kretek indulgence with a rich taste.">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="robots" content="noindex, nofollow">
+
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/Gotham-Bold.woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/branded.css">
+</head>
+<body class="is-loading">
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" data-nav>
+    <button class="nav__burger" type="button" aria-label="Menu" aria-expanded="false" data-burger>
+      <img src="../assets/ui/icon-menu.png" alt="" width="22" height="25">
+    </button>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#top" class="nav__link" data-i18n="nHome">HOME</a>
+      <div class="nav__dd">
+        <button class="nav__link" type="button" aria-haspopup="true" aria-expanded="false" data-dd>
+          <span data-i18n="nProduct">PRODUCT</span>
+          <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M1.5 4l4.5 4.5L10.5 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="nav__menu" role="menu">
+          <ul class="nav__products">
+            <li><a role="menuitem" href="#fine-cut"><span class="nav__thumb"><img src="../assets/branded/product-fine-cut.jpg" alt="" loading="lazy" width="762" height="464"></span><span class="nav__pname">DUNHILL FINE CUT</span></a></li>
+            <li><a role="menuitem" href="#evoque"><span class="nav__thumb"><img src="../assets/branded/product-evoque.jpg" alt="" loading="lazy" width="824" height="464"></span><span class="nav__pname">DUNHILL EVOQUE</span></a></li>
+            <li><a role="menuitem" href="#mixtures"><span class="nav__thumb"><img src="../assets/branded/product-mixtures.jpg" alt="" loading="lazy" width="825" height="464"></span><span class="nav__pname">DUNHILL MIXTURES</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <a href="#support" class="nav__link" data-i18n="nSupport">SUPPORT</a>
+    </nav>
+
+    <a class="nav__logo" href="#top" aria-label="Dunhill">
+      <img src="../assets/branded/logo-dunhill.png" alt="Dunhill London 1907" width="120" height="41">
+    </a>
+
+    <div class="nav__right">
+      <div class="lang" role="group" aria-label="Language">
+        <button class="lang__btn" type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button class="lang__btn" type="button" data-lang="id" aria-pressed="false">ID</button>
+      </div>
+      <a class="nav__logout" href="../index.html" aria-label="Logout" data-logout data-i18n-aria="logout">
+        <img src="../assets/ui/icon-logout.png" alt="" width="20" height="23">
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO — vertical (top/bottom) before/after ============ -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero__panel"><!-- blok hitam: TIDAK ikut interaksi slider -->
+        <h1 class="hero__title" aria-label="Hitam juga bisa smooth">
+          <span class="mask" aria-hidden="true"><span class="mask__inner">HITAM</span></span><br class="br-d">
+          <span class="mask" aria-hidden="true"><span class="mask__inner">JUGA</span></span><br class="br-m">
+          <span class="mask" aria-hidden="true"><span class="mask__inner">BISA</span></span><br class="br-d">
+          <span class="mask" aria-hidden="true"><span class="mask__inner">SMOOTH</span></span>
+        </h1>
+        <p class="hero__tag"><span data-i18n="tag1">KNOW WHAT</span><span data-i18n="tag2">MATTERS</span></p>
+      </div>
+      <div class="hero__strip" aria-hidden="true"></div>
+
+      <div class="compare" data-compare data-start="53"
+           role="group" aria-label="Before / after comparison">
+        <!-- BEFORE (bawah) -->
+        <div class="compare__layer">
+          <picture>
+            <source media="(max-width: 767px)" srcset="../assets/branded/hero-before-mobile.jpg">
+            <img class="compare__img" src="../assets/branded/hero-before.jpg" alt="Dunhill Kretek tin with chocolate, cloves and a coffee cup" draggable="false" data-parallax="-1">
+          </picture>
+        </div>
+        <!-- AFTER (atas) — di-clip sesuai posisi slider -->
+        <div class="compare__layer compare__layer--after" aria-hidden="true">
+          <picture>
+            <source media="(max-width: 767px)" srcset="../assets/branded/hero-after-mobile.jpg">
+            <img class="compare__img" src="../assets/branded/hero-after.jpg" alt="" draggable="false" data-parallax="1">
+          </picture>
+        </div>
+        <div class="compare__divider" aria-hidden="true"></div>
+        <button class="compare__handle" type="button" role="slider"
+                aria-label="Drag up or down to compare" data-i18n-aria="sliderLabel"
+                aria-valuemin="0" aria-valuemax="100" aria-valuenow="53" aria-orientation="vertical">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path d="M6 9l6-6 6 6M6 15l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE (gold) ============ -->
+    <div class="marquee marquee--gold" data-marquee aria-label="Refined craftsmanship" data-i18n-aria="mq">
+      <div class="marquee__track" data-marquee-track>
+        <span class="marquee__item"><span data-i18n="mq">REFINED CRAFTMANSHIP</span><i class="marquee__dot" aria-hidden="true"></i></span>
+      </div>
+    </div>
+
+    <!-- ============ LIFESTYLE ============ -->
+    <section class="tray" aria-label="Lifestyle">
+      <video class="tray__img" data-tray data-video autoplay muted loop playsinline preload="metadata" poster="../assets/branded/story-poster.jpg" aria-label="Dunhill craftsmanship film" disablepictureinpicture>
+        <source src="../assets/branded/story-mobile.mp4" type="video/mp4" media="(max-width: 767px)">
+        <source src="../assets/branded/story.mp4" type="video/mp4">
+      </video>
+    </section>
+
+    <!-- ============ CAROUSEL ============ -->
+    <section class="heritage" aria-roledescription="carousel" data-carousel>
+      <h2 class="heritage__title">
+        <span data-i18n="h1">REDEFINING</span>
+        <strong data-i18n="h2">INDONESIA’S KRETEK HERITAGE</strong>
+      </h2>
+
+      <div class="carousel" data-carousel-viewport>
+        <ul class="carousel__track" data-carousel-track>
+          <li class="card" data-card="0">
+            <img src="../assets/branded/card-quality.webp" alt="" loading="lazy" draggable="false" width="800" height="450">
+            <div class="card__cap"><strong data-i18n="c0t">HIGH QUALITY INGREDIENTS</strong><span data-i18n="c0s">HAND CRAFTED BY MASTER BLENDER</span></div>
+          </li>
+          <li class="card" data-card="1">
+            <img src="../assets/branded/card-fine-cuts.webp" alt="" loading="lazy" draggable="false" width="800" height="450">
+            <div class="card__cap"><strong data-i18n="c1t">FINE CUTS</strong><span data-i18n="c1s">PRIMARILY FROM TEMANGGUNG AND MADURA</span></div>
+          </li>
+          <li class="card" data-card="2">
+            <img src="../assets/branded/card-cloves.webp" alt="" loading="lazy" draggable="false" width="800" height="450">
+            <div class="card__cap"><strong data-i18n="c2t">ENRICHED WITH</strong><span data-i18n="c2s">MANADO CLOVES</span></div>
+          </li>
+          <li class="card" data-card="3">
+            <img src="../assets/branded/card-choco-mocha.webp" alt="" loading="lazy" draggable="false" width="800" height="450">
+            <div class="card__cap"><strong data-i18n="c3t">DISTINCT DUNHILL’S</strong><span data-i18n="c3s">CHOCO MOCHA AROMA</span></div>
+          </li>
+          <li class="card" data-card="4">
+            <img src="../assets/branded/card-freshloc.webp" alt="" loading="lazy" draggable="false" width="800" height="450">
+            <div class="card__cap"><strong data-i18n="c4t">PRESERVED WITH</strong><span data-i18n="c4s">FRESHLOC</span></div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="carousel__nav">
+        <button type="button" class="arrow" data-prev aria-label="Previous">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path d="M20 12H4m6-7-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button type="button" class="arrow" data-next aria-label="Next">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 12h16m-6-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE (dark) ============ -->
+    <div class="marquee marquee--dark" data-marquee aria-label="Refined craftsmanship" data-i18n-aria="mq">
+      <div class="marquee__track" data-marquee-track>
+        <span class="marquee__item"><span data-i18n="mq">REFINED CRAFTMANSHIP</span><i class="marquee__dot" aria-hidden="true"></i></span>
+      </div>
+    </div>
+
+    <!-- ============ PILLARS ============ -->
+    <section class="pillars" aria-label="Highlights">
+      <h2 class="pillars__title" data-reveal data-i18n="pt">DUNHILL HAND CRAFTED KRETEK</h2>
+      <div class="pillars__grid">
+        <article class="pillar" data-reveal>
+          <img class="pillar__icon" src="../assets/branded/icon-d.webp" alt="" width="240" height="240" loading="lazy" draggable="false">
+          <p class="pillar__txt"><strong data-i18n="k1a">MODERN KRETEK</strong><span data-i18n="k1b">EXPERIENCE</span></p>
+        </article>
+
+        <article class="pillar" data-reveal>
+          <img class="pillar__icon" src="../assets/branded/icon-flower.webp" alt="" width="240" height="240" loading="lazy" draggable="false">
+          <p class="pillar__txt"><strong data-i18n="k2a">RICH</strong><span data-i18n="k2b">TASTE</span></p>
+        </article>
+
+        <article class="pillar" data-reveal>
+          <img class="pillar__icon" src="../assets/branded/icon-wind.webp" alt="" width="240" height="240" loading="lazy" draggable="false">
+          <p class="pillar__txt"><span data-i18n="k3a">SMOOTH</span><strong data-i18n="k3b">EFFORTLESS DRAW</strong></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ INDULGENCE ============ -->
+    <section class="indulge" aria-label="A rich taste">
+      <picture><source media="(max-width: 767px)" srcset="../assets/branded/rich-taste-mobile.jpg"><img class="indulge__img" src="../assets/branded/rich-taste.jpg" alt="Dunhill Kretek tin with a cup of coffee, cocoa and kraft paper" loading="lazy" data-indulge></picture>
+      <h2 class="indulge__title" data-reveal>
+        <span><span data-i18n="i1">A MODERN KRETEK INDULGENCE</span> <em data-i18n="i1b">WITH</em></span>
+        <i data-i18n="i2">A Rich Taste.</i>
+      </h2>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="support">
+    <img class="footer__logo" src="../assets/branded/logo-dunhill.png" alt="Dunhill London 1907" width="125" height="43">
+    <div class="footer__cols">
+      <div class="footer__col">
+        <h3 data-i18n="fHelp">Need Help?</h3>
+        <p class="footer__big">0818-660-000 (SMS)<br>150300 (HOTLINE)</p>
+        <p class="footer__small" data-i18n="fHours" data-i18n-html>MONDAY - FRIDAY • 9AM - 6PM<br>SATURDAY • 9AM - 12PM<br>EXCLUDE SUNDAY AND PUBLIC HOLIDAYS</p>
+      </div>
+      <div class="footer__col">
+        <h3 data-i18n="fLinks">Quick Links</h3>
+        <ul class="footer__links">
+          <li><a href="#" data-i18n="fTerms">TERMS &amp; CONDITIONS</a></li>
+          <li><a href="#" data-i18n="fPrivacy">PRIVACY POLICY</a></li>
+          <li><a href="#" data-i18n="fCookies">COOKIES POLICY</a></li>
+          <li><a href="#support" data-i18n="nSupport">SUPPORT</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="where">
+      <h3 data-i18n="fWhere">Where To Buy?</h3>
+      <picture class="where__logos">
+        <source media="(max-width: 767px)" srcset="../assets/branded/partners-mobile.webp">
+        <img src="../assets/branded/partners.webp" alt="Alfamart, Circle K, Alfamidi, Lawson, FamilyMart, Pepito, Coco Mart, M Mart, Indomaret" loading="lazy" width="1800" height="117">
+      </picture>
+    </div>
+
+  </footer>
+
+  <!-- ============ GHW — stacked on bottom (fixed) ============ -->
+  <aside class="ghw" data-ghw role="note" aria-label="Peringatan kesehatan">
+    <picture>
+      <source media="(max-width: 767px)" srcset="../assets/branded/ghw-mobile.webp" width="1200" height="510">
+      <img src="../assets/branded/ghw.webp" alt="PERINGATAN: Karena merokok, saya terkena kanker tenggorokan. Layanan berhenti merokok (0800-177-6565). Dilarang menjual dan memberi kepada orang di bawah usia 21 tahun dan perempuan hamil. 21+" width="2400" height="217">
+    </picture>
+  </aside>
+
+  <script src="../assets/js/branded.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "dunhill-mixture-revamp",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "npx --yes live-server . --port=5500 --open=/",
+    "start": "npx --yes live-server . --port=5500 --open=/",
+    "serve": "python3 -m http.server 5500"
+  }
+}

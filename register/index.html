@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sign in — BAT</title>
+  <meta name="theme-color" content="#112a62">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/Gotham-Black.woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/register.css">
+</head>
+<body class="is-loading" data-view="signin">
+
+  <header class="top">
+    <nav class="top__links" aria-label="Primary">
+      <a href="../index.html" data-i18n="home">HOME</a>
+      <a href="#support" data-i18n="support">SUPPORT</a>
+    </nav>
+    <a class="top__logo" href="../index.html" aria-label="BAT"><img src="../assets/ui/bat-logo.png" alt="BAT" width="196" height="70"></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button class="lang__btn" type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button class="lang__btn" type="button" data-lang="id" aria-pressed="false">ID</button>
+    </div>
+  </header>
+
+  <main class="stage">
+    <div class="panel">
+
+      <!-- ================= SIGN IN ================= -->
+      <section class="view view--signin" aria-labelledby="t-signin" data-view-id="signin">
+        <h1 id="t-signin" class="title" data-i18n="signinT">SIGN IN</h1>
+        <form class="form" novalidate data-form="signin">
+          <div class="field">
+            <label for="si-email" data-i18n="email">EMAIL ADDRESS</label>
+            <input id="si-email" name="email" value="demo@dunhill.test" type="email" inputmode="email" autocomplete="email" placeholder="you@email.com" data-i18n-ph="emailPh" required>
+            <p class="err" data-err></p>
+          </div>
+          <div class="field">
+            <label for="si-pass" data-i18n="password">PASSWORD</label>
+            <div class="pw">
+              <input id="si-pass" name="password" value="Dunhill2026" type="password" autocomplete="current-password" placeholder="Enter a password" data-i18n-ph="passPh" required>
+              <button type="button" class="pw__toggle" data-toggle-pw aria-label="Show password" data-i18n-aria="showPw"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button>
+            </div>
+            <p class="err" data-err></p>
+          </div>
+          <p class="demo" data-i18n="demoNote">Demo account — details are pre-filled, just press Sign In.</p>
+          <a class="forgot" href="#forgot"><span data-i18n="forgot">FORGOT PASSWORD?</span> <i aria-hidden="true">→</i></a>
+          <button class="btn" type="submit"><span data-i18n="signinBtn">SIGN IN</span></button>
+        </form>
+
+        <div class="alt">
+          <p data-i18n="noAcc">Don’t Have An Account?</p>
+          <button class="btn btn--ghost" type="button" data-go="register"><span data-i18n="registerBtn">REGISTER</span></button>
+          <small data-i18n="saveNote">You can save your details for next time by creating an account later</small>
+        </div>
+      </section>
+
+      <!-- ================= REGISTER ================= -->
+      <section class="view view--register" aria-labelledby="t-reg" data-view-id="register" hidden>
+        <h1 id="t-reg" class="title" data-i18n="regT">REGISTER</h1>
+        <form class="form" novalidate data-form="register">
+          <div class="field">
+            <label for="rg-name" data-i18n="name">FULL NAME</label>
+            <input id="rg-name" name="name" type="text" autocomplete="name" placeholder="Your name" data-i18n-ph="namePh" required>
+            <p class="err" data-err></p>
+          </div>
+          <div class="field">
+            <label for="rg-email" data-i18n="email">EMAIL ADDRESS</label>
+            <input id="rg-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@email.com" data-i18n-ph="emailPh" required>
+            <p class="err" data-err></p>
+          </div>
+          <div class="field">
+            <label for="rg-dob" data-i18n="dob">DATE OF BIRTH</label>
+            <input id="rg-dob" name="dob" type="date" autocomplete="bday" required>
+            <p class="err" data-err></p>
+          </div>
+          <div class="field">
+            <label for="rg-pass" data-i18n="password">PASSWORD</label>
+            <div class="pw">
+              <input id="rg-pass" name="password" type="password" autocomplete="new-password" placeholder="Min. 8 characters" data-i18n-ph="newPassPh" required>
+              <button type="button" class="pw__toggle" data-toggle-pw aria-label="Show password" data-i18n-aria="showPw"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button>
+            </div>
+            <p class="err" data-err></p>
+          </div>
+          <label class="check">
+            <input type="checkbox" name="age" required>
+            <span class="check__box" aria-hidden="true"></span>
+            <span data-i18n="ageConfirm">I confirm that I am 21 years or older and a current smoker.</span>
+          </label>
+          <p class="err err--check" data-err></p>
+          <button class="btn" type="submit"><span data-i18n="createBtn">CREATE ACCOUNT</span></button>
+        </form>
+
+        <div class="alt">
+          <p data-i18n="haveAcc">Already Have An Account?</p>
+          <button class="btn btn--ghost" type="button" data-go="signin"><span data-i18n="signinBtn">SIGN IN</span></button>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="../assets/js/register.js" defer></script>
+</body>
+</html>

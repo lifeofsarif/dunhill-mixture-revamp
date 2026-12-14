@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Your Next Signature</title>
+  <meta name="description" content="Slide to experience a richer taste.">
+  <meta name="theme-color" content="#000000">
+  <meta name="robots" content="noindex, nofollow">
+
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/Gotham-Bold.woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/img/hero-before.jpg" media="(min-width: 768px)">
+  <link rel="preload" as="image" href="assets/img/hero-after.jpg" media="(min-width: 768px)">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="is-loading">
+
+  <!-- ============ TOP BAR ============ -->
+  <header class="topbar" data-topbar>
+    <div class="topbar__center">
+      <span class="topbar__tagline" data-i18n="tagline">YOUR NEXT SIGNATURE</span>
+      <a class="btn btn--gold btn--sm" href="#register" data-magnetic data-cta="register">
+        <span class="btn__label" data-i18n="register">REGISTER</span>
+      </a>
+    </div>
+    <div class="lang" role="group" aria-label="Language">
+      <button class="lang__btn" type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button class="lang__btn" type="button" data-lang="id" aria-pressed="false">ID</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO / BEFORE-AFTER SPLIT ============ -->
+    <section class="hero" aria-label="Hero">
+      <div class="compare" data-compare data-start-desktop="68" data-start-mobile="50">
+        <!-- BEFORE (kiri) -->
+        <div class="compare__layer compare__layer--before">
+          <picture>
+            <source media="(max-width: 767px)" srcset="assets/img/hero-before-mobile.jpg">
+            <img class="compare__img" src="assets/img/hero-before.jpg" alt="" draggable="false" data-parallax="-1">
+          </picture>
+        </div>
+        <!-- AFTER (kanan) — di-clip sesuai posisi slider -->
+        <div class="compare__layer compare__layer--after" aria-hidden="true">
+          <picture>
+            <source media="(max-width: 767px)" srcset="assets/img/hero-after-mobile.jpg">
+            <img class="compare__img" src="assets/img/hero-after.jpg" alt="" draggable="false" data-parallax="1">
+          </picture>
+        </div>
+
+        <div class="compare__shade" aria-hidden="true"></div>
+
+        <h1 class="hero__title">
+          <span class="mask"><span class="mask__inner" data-i18n="hero1">SLIDE TO EXPERIENCE</span></span>
+          <span class="mask"><strong class="mask__inner" data-i18n="hero2">A RICHER TASTE</strong></span>
+        </h1>
+
+        <div class="compare__divider" aria-hidden="true"></div>
+        <button class="compare__handle" type="button" role="slider"
+                aria-label="Before / after comparison" data-i18n-aria="sliderLabel"
+                aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-orientation="horizontal">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path d="M9 6 3 12l6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-label="Refined craftsmanship" data-marquee>
+      <div class="marquee__track" data-marquee-track>
+        <span class="marquee__item"><span data-i18n="marquee">REFINED CRAFTSMANSHIP</span><i class="marquee__dot" aria-hidden="true"></i></span>
+      </div>
+    </div>
+
+    <!-- ============ PILLARS ============ -->
+    <section class="pillars" aria-label="Highlights">
+      <div class="pillars__grid">
+        <article class="pillar" data-reveal>
+          <img class="pillar__icon" src="assets/img/icon-flower.webp" alt="" width="240" height="240" loading="lazy" draggable="false">
+          <h2 class="pillar__title" data-i18n="p1t">DRAWN FROM HERITAGE</h2>
+          <p class="pillar__desc" data-i18n="p1d">A legacy that continues to be perfected.</p>
+        </article>
+
+        <article class="pillar" data-reveal>
+          <img class="pillar__icon" src="assets/img/icon-globe.webp" alt="" width="240" height="240" loading="lazy" draggable="false">
+          <h2 class="pillar__title" data-i18n="p2t">WORLD-CLASS PRECISION</h2>
+          <p class="pillar__desc" data-i18n="p2d">A choice of flavors, precision without compromise.</p>
+        </article>
+
+        <article class="pillar" data-reveal>
+          <img class="pillar__icon" src="assets/img/icon-feather.webp" alt="" width="240" height="240" loading="lazy" draggable="false">
+          <h2 class="pillar__title" data-i18n="p3t">EFFORTLESSLY SMOOTH</h2>
+          <p class="pillar__desc" data-i18n="p3d">A balanced, well-crafted blend.</p>
+        </article>
+      </div>
+
+      <div class="pillars__cta" data-reveal>
+        <a class="btn btn--gold btn--lg" href="#register" data-magnetic data-cta="experience">
+          <span class="btn__label" data-i18n="cta">EXPERIENCE IT NOW</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
