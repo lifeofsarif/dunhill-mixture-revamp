@@ -327,6 +327,25 @@
       play();
     };
     viewport.addEventListener("pointerup", up); viewport.addEventListener("pointercancel", up);
+    // trackpad / mouse wheel horizontal: ikut jari, lepas = pindah kartu
+    let wAcc = 0, wTimer = 0, wRaf = 0;
+    viewport.addEventListener("wheel", e => {
+      if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return; // scroll vertikal biarkan normal
+      e.preventDefault();
+      if (locked || dragging) return;
+      stop();
+      wAcc -= e.deltaX;
+      wAcc = Math.max(-cards[index].offsetWidth * 1.2, Math.min(cards[index].offsetWidth * 1.2, wAcc));
+      viewport.classList.add("is-dragging");
+      if (!wRaf) wRaf = requestAnimationFrame(() => { wRaf = 0; render(false, wAcc); });
+      clearTimeout(wTimer);
+      wTimer = setTimeout(() => {
+        const w = cards[index].offsetWidth, d = wAcc; wAcc = 0;
+        viewport.classList.remove("is-dragging");
+        if (d < -w * .12) next(); else if (d > w * .12) prev(); else render(true);
+        play();
+      }, 110);
+    }, { passive: false });
     // klik kartu samping = jadikan aktif
     track.addEventListener("click", e => { if (moved) return; const c = e.target.closest(".card"); if (!c) return; const i = cards.indexOf(c); if (i !== index) go(i); });
 
