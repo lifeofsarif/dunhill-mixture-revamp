@@ -35,7 +35,7 @@
       register: "DAFTAR",
       hero1: "GESER DAN TEMUKAN",
       hero2: "KEKAYAAN CITA RASA",
-      marquee: "KERAJINAN TERBAIK",
+      marquee: "REFINED CRAFTSMANSHIP",
       p1t: "TERINSPIRASI DARI TRADISI",
       p1d: "Warisan yang terus disempurnakan.",
       p2t: "KUALITAS KELAS DUNIA",

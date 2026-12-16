@@ -244,6 +244,7 @@ body.is-ready .ghw { transform: none; }
 .pillar__icon { display: block; width: clamp(84px, 7.6vw, 124px); height: auto; margin: 0 auto clamp(14px, 1.5vw, 26px); object-fit: contain; user-select: none; }
 .pillar__txt { display: grid; gap: .45em; justify-items: center; font-size: clamp(13px, 1.1vw, 18px); letter-spacing: .1em; color: var(--gold-icon); font-weight: 400; text-transform: uppercase; }
 .pillar__txt strong { font-weight: 800; }
+html[lang="id"] .pillar:nth-child(1) .pillar__txt strong { order: 2; }
 
 [data-reveal] { opacity: 0; transform: translate3d(0, 40px, 0); transition: opacity 1.1s var(--ease-out), transform 1.1s var(--ease-out); transition-delay: var(--d, 0s); }
 [data-reveal].is-in { opacity: 1; transform: none; }
