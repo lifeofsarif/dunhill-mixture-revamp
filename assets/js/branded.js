@@ -288,7 +288,7 @@
       if (!animate) { void track.offsetWidth; track.classList.remove("is-jump"); }
     }
     function go(i) {
-      if (locked) return;
+      if (locked) { render(true); return; }
       index = i; locked = true; render(true);
       setTimeout(() => {
         // loncat tanpa transisi ke set tengah supaya tak ada ujung
@@ -301,21 +301,29 @@
     function play() { if (reduceMotion) return; stop(); auto = setInterval(next, 5200); }
     function stop() { clearInterval(auto); }
 
+    let lastX = 0, lastT = 0, vx = 0, raf = 0;
     viewport.addEventListener("pointerdown", e => {
-      if (e.button !== 0) return;
-      dragging = true; moved = false; startX = e.clientX; dragDx = 0; viewport.classList.add("is-dragging"); stop();
-      viewport.setPointerCapture(e.pointerId);
+      if (e.button !== 0 || locked) return;
+      dragging = true; moved = false; startX = lastX = e.clientX; lastT = performance.now(); vx = 0; dragDx = 0; stop();
+      try { viewport.setPointerCapture(e.pointerId); } catch {}
     });
     viewport.addEventListener("pointermove", e => {
       if (!dragging) return;
-      dragDx = e.clientX - startX; if (Math.abs(dragDx) > 6) moved = true;
-      render(false, dragDx);
+      dragDx = e.clientX - startX;
+      const t = performance.now(), dt = Math.max(1, t - lastT);
+      vx = .8 * vx + .2 * ((e.clientX - lastX) / dt); lastX = e.clientX; lastT = t;
+      if (!moved && Math.abs(dragDx) > 6) { moved = true; viewport.classList.add("is-dragging"); }
+      if (moved && !raf) raf = requestAnimationFrame(() => { raf = 0; if (dragging) render(false, dragDx); });
     });
     const up = e => {
       if (!dragging) return; dragging = false; viewport.classList.remove("is-dragging");
       try { viewport.releasePointerCapture(e.pointerId); } catch {}
+      if (raf) { cancelAnimationFrame(raf); raf = 0; }
       const w = cards[index].offsetWidth;
-      if (dragDx < -w * .18) next(); else if (dragDx > w * .18) prev(); else render(true);
+      // geser jauh ATAU flick cepat = pindah kartu
+      if (dragDx < -w * .12 || (vx < -.45 && dragDx < -12)) next();
+      else if (dragDx > w * .12 || (vx > .45 && dragDx > 12)) prev();
+      else render(true);
       play();
     };
     viewport.addEventListener("pointerup", up); viewport.addEventListener("pointercancel", up);
