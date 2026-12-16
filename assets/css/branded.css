@@ -194,8 +194,8 @@ body.is-ready .hero__tag { opacity: 1; transform: none; }
 /* =========================================================
    TRAY (lifestyle) + WARNING
    ========================================================= */
-.tray { position: relative; overflow: hidden; background: #2a1a0e; aspect-ratio: 16 / 9; }
-.tray__img { display: block; position: absolute; inset: -6% 0; width: 100%; height: 112%; object-fit: cover; will-change: transform; transform: translate3d(0, var(--ty, 0px), 0) scale(var(--ts, 1.04)); }
+.tray { position: relative; overflow: hidden; background: #000; line-height: 0; }
+.tray__img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; background: #000; }
 
 /* GHW — stacked on bottom, stays fixed while scrolling */
 .ghw { position: fixed; left: 0; right: 0; bottom: 0; z-index: 90; background: #000; transform: translate3d(0, 100%, 0); transition: transform 1s var(--ease-out) .5s; box-shadow: 0 -10px 30px rgba(0,0,0,.35); padding-bottom: env(safe-area-inset-bottom); }
@@ -333,7 +333,6 @@ html[lang="id"] .pillar:nth-child(1) .pillar__txt strong { order: 2; }
   .marquee__item { font-size: 13px; }
   .marquee__dot { width: 6px; height: 6px; margin: 0 30px; }
 
-  .tray { aspect-ratio: 4 / 3; }
 
   .heritage { padding: 48px 0 56px; background-image: url("../branded/heritage-gold-mobile.jpg"); background-size: cover; }
   .heritage__title { font-size: 4.6vw; }
